@@ -1,0 +1,35 @@
+1. instalace npm
+"npm init" v cmd projektu
+"npm install" v cmd projektu
+"npm install express" v cmd pr
+"npm install ejs" v cmd pr
+
+2. script.js
+import do projektu - vsechny potrebne pakety
+-- const express = require("express");
+const path = require("path") --
+
+ZPRACOVAVANI PROJEKTU
+const app = express();
+
+const port = 3306;
+
+-- import express from 'express'
+const app = express()
+app.get('/', (req, res) => {
+  res.send('Hello World')
+})
+app.listen(3000) --
+
+index.ejs do views, pak do scriptu zadavame hlavni cestu:
+-- app.set("view engine", "ejs")
+app.set("views", path.join(__dirname, "views")); 
+app.listen(port, () => {
+    console.log(`Server bezi na adrese http://localhost:${port}`);
+  }); -- OZNAMENI O ZPRACOVANI
+
+HLAVNI WEB
+-- app.get('/', (req, res) => {
+    res.render('index', req.query);
+}) --
+
